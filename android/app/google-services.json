@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862177709543",
+    "project_id": "netrix-pkl1212",
+    "storage_bucket": "netrix-pkl1212.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862177709543:android:a72eae4264b19231f7c142",
+        "android_client_info": {
+          "package_name": "com.netrix.smartcane"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKCKNyzphyQLsGD9_Yhz0awQeQC1ZmmTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
